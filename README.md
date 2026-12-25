@@ -57,3 +57,7 @@ Press `Ctrl + C` to stop.
 - Email or Telegram alerts
 - Configurable limits from a file
 - Web dashboard to monitor several machines
+**Running on Linux (Ubuntu, GitHub Codespaces)**
+
+![Linux](screenshots/linux.png)
+![Linux warning](screenshots/linux-warning.png)
