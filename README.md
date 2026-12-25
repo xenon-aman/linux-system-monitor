@@ -18,7 +18,7 @@ A lightweight Java terminal application that monitors a computer's resources in 
 
 **Warning when a limit is crossed**
 
-![Warning](screenshots/warning.png)
+![Warning](screenshots/linux-warning.png)
 
 ## Technologies
 - Java 17+
@@ -57,6 +57,7 @@ Press `Ctrl + C` to stop.
 - Email or Telegram alerts
 - Configurable limits from a file
 - Web dashboard to monitor several machines
+
 **Running on Linux (Ubuntu, GitHub Codespaces)**
 
 
